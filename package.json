@@ -16,6 +16,6 @@
     "test": "renovate-config-validator ./default.json"
   },
   "dependencies": {
-    "renovate": "45.28.0"
+    "renovate": "45.30.6"
   }
 }
